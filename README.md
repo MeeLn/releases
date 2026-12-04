@@ -1,16 +1,17 @@
 # Releases
 
-Downloadable builds of my projects: Android apps and a Linux desktop game.
+Downloadable builds of my projects: Android apps, an Android game and a Linux desktop game.
 Each project has its own release with full notes, install steps and a SHA-256
 checksum. This repository holds the builds only; there is no source code here.
 
 | Project | Version | Platform | Download |
 | --- | --- | --- | --- |
-| [ZeroGrid](#zerogrid) | 1.0.0 | Android 7.0+ | [ZeroGrid-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/zerogrid-v1.0.0/ZeroGrid-1.0.0-release.apk) |
+| [ZeroGrid](#zerogrid) | 1.0.1 | Android 7.0+ | [ZeroGrid-1.0.1-release.apk](https://github.com/MeeLn/releases/releases/download/zerogrid-v1.0.1/ZeroGrid-1.0.1-release.apk) |
 | [ALTKit](#altkit) | 0.6.1 | Android 8.0+ | [ALTKit-0.6.1-release.apk](https://github.com/MeeLn/releases/releases/download/altkit-v0.6.1/ALTKit-0.6.1-release.apk) |
 | [AttendEase](#attendease) | 1.0.0 | Android 7.0+ | [AttendEase-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/attendease-v1.0.0/AttendEase-1.0.0-release.apk) |
 | [AttendEase Legacy](#attendease-legacy) | 1.0 | Android 5.0+ | [Legacy_AttendEase.apk](https://github.com/MeeLn/releases/releases/download/attendease-legacy-v1.0/Legacy_AttendEase.apk) |
-| [DashLeapster](#dashleapster) | 1.0.0 | Linux x86_64 | [DashLeapster-linux-x86_64.tar.gz](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.0/DashLeapster-linux-x86_64.tar.gz) |
+| [DashLeapster](#dashleapster) | 1.0.1 | Linux x86_64 | [DashLeapster-linux-x86_64.tar.gz](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.1/DashLeapster-linux-x86_64.tar.gz) |
+| [The Uncounted](#the-uncounted) | 1.0.0 | Android 7.0+ | [TheUncounted-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/theuncounted-v1.0.0/TheUncounted-1.0.0-release.apk) |
 
 All releases: [github.com/MeeLn/releases/releases](https://github.com/MeeLn/releases/releases)
 
@@ -32,12 +33,12 @@ nothing leaves the two devices.
 
 | | |
 | --- | --- |
-| Release | [zerogrid-v1.0.0](https://github.com/MeeLn/releases/releases/tag/zerogrid-v1.0.0) |
+| Release | [zerogrid-v1.0.1](https://github.com/MeeLn/releases/releases/tag/zerogrid-v1.0.1) |
 | Package | `com.zerogrid.app` |
 | Requires | Android 7.0+ (API 24), target SDK 36 |
 | Permissions | Camera, Vibrate; read-only network/Wi-Fi state (offline audit), legacy Bluetooth (API ≤ 30 only) |
-| SHA-256 | `6a0ed69ff20c6508a6267041b4113374259566081b511e5f162edc6f8db06a27` |
-| Size | 68,862,311 bytes |
+| SHA-256 | `83d4d9bf66ea8a6e2908e5810b3606bf1bff1b54cf0e3499aa46d332d61abdcc` |
+| Size | 68,862,315 bytes |
 
 ## ALTKit
 
@@ -120,13 +121,37 @@ sudo apt install libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-ttf-2.0-0 libsdl2-mix
 
 | | |
 | --- | --- |
-| Release | [dashleapster-v1.0.0](https://github.com/MeeLn/releases/releases/tag/dashleapster-v1.0.0) |
+| Release | [dashleapster-v1.0.1](https://github.com/MeeLn/releases/releases/tag/dashleapster-v1.0.1) |
 | Requires | x86_64, glibc 2.34+, libstdc++ with GLIBCXX_3.4.32 |
 | Controls | Space jump · ↑ flip gravity · ↓ reset gravity · F11 fullscreen |
-| SHA-256 | `8ea5c49bccf8f92f97b09273f574d59cd2235b2a174f06aff46666a1ea591caa` |
-| Size | 25,086,433 bytes |
+| SHA-256 | `27a417c48a6d65906292323642b331c344faae9556fd38a5954a0abaee5a00d9` |
+| Size | 25,088,209 bytes |
 
 Linux only; a Windows package is not included.
+
+## The Uncounted
+
+**A top-down prison-escape game** for Android, made with Flutter and Flame.
+Wake up in a cell, learn the routine, keep your head down and find a way out.
+Four prisons, called Case Files, each with its own story and several ways out.
+
+- Greenstone, Ironwall, Frostpeak and Blackwater, each unlocked by finishing the
+  one before
+- Counts, meals, work and yard time; guards who see you, cameras that sweep,
+  doors that lock on the clock
+- Crafting, trading, gifts, disguises and lockpicks, plus the cold at Frostpeak
+  and the tides at Blackwater
+- Every story and every escape route is played end to end by an automated
+  player in the test suite
+
+| | |
+| --- | --- |
+| Release | [theuncounted-v1.0.0](https://github.com/MeeLn/releases/releases/tag/theuncounted-v1.0.0) |
+| Package | `com.theuncounted.game` |
+| Requires | Android 7.0+ (API 24), target SDK 36; landscape |
+| Permissions | None (no network code, no data collected) |
+| SHA-256 | `5e8e5dab6baf0900353c13024168f770d0e3789ac0d6aac984858be774401bcf` |
+| Size | 71,901,054 bytes |
 
 ---
 
@@ -142,12 +167,12 @@ Linux only; a Windows package is not included.
 Compare the file's SHA-256 with the value listed above (and in its release notes):
 
 ```sh
-sha256sum ZeroGrid-1.0.0-release.apk                       # Linux
-shasum -a 256 ZeroGrid-1.0.0-release.apk                   # macOS
+sha256sum ZeroGrid-1.0.1-release.apk                       # Linux
+shasum -a 256 ZeroGrid-1.0.1-release.apk                   # macOS
 ```
 
 ```powershell
-Get-FileHash .\ZeroGrid-1.0.0-release.apk -Algorithm SHA256   # Windows
+Get-FileHash .\ZeroGrid-1.0.1-release.apk -Algorithm SHA256   # Windows
 ```
 
 If the values don't match, don't install the file; download it again.
