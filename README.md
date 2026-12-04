@@ -11,7 +11,7 @@ checksum. This repository holds the builds only; there is no source code here.
 | [AttendEase](#attendease) | 1.0.0 | Android 7.0+ | [AttendEase-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/attendease-v1.0.0/AttendEase-1.0.0-release.apk) |
 | [AttendEase Legacy](#attendease-legacy) | 1.0 | Android 5.0+ | [Legacy_AttendEase.apk](https://github.com/MeeLn/releases/releases/download/attendease-legacy-v1.0/Legacy_AttendEase.apk) |
 | [DashLeapster](#dashleapster) | 1.0.1 | Linux x86_64 | [DashLeapster-linux-x86_64.tar.gz](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.1/DashLeapster-linux-x86_64.tar.gz) |
-| [The Uncounted](#the-uncounted) | 1.0.0 | Android 7.0+ | [TheUncounted-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/theuncounted-v1.0.0/TheUncounted-1.0.0-release.apk) |
+| [The Uncounted](#the-uncounted) | 1.0.1 | Android 7.0+ | [TheUncounted-1.0.1-release.apk](https://github.com/MeeLn/releases/releases/download/theuncounted-v1.0.1/TheUncounted-1.0.1-release.apk) |
 
 All releases: [github.com/MeeLn/releases/releases](https://github.com/MeeLn/releases/releases)
 
@@ -146,11 +146,11 @@ Four prisons, called Case Files, each with its own story and several ways out.
 
 | | |
 | --- | --- |
-| Release | [theuncounted-v1.0.0](https://github.com/MeeLn/releases/releases/tag/theuncounted-v1.0.0) |
+| Release | [theuncounted-v1.0.1](https://github.com/MeeLn/releases/releases/tag/theuncounted-v1.0.1) |
 | Package | `com.theuncounted.game` |
 | Requires | Android 7.0+ (API 24), target SDK 36; landscape |
 | Permissions | None (no network code, no data collected) |
-| SHA-256 | `5e8e5dab6baf0900353c13024168f770d0e3789ac0d6aac984858be774401bcf` |
+| SHA-256 | `075b73634780c223a88e67be5b07599e240ad71167030a8c81480467637f0e59` |
 | Size | 71,901,054 bytes |
 
 ---
