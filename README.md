@@ -1,6 +1,6 @@
 # Releases
 
-Downloadable builds of my projects: Android apps, an Android game and a Linux desktop game.
+Downloadable builds of my projects: Android apps, an Android game and a Linux/Windows desktop game.
 Each project has its own release with full notes, install steps and a SHA-256
 checksum. This repository holds the builds only; there is no source code here.
 
@@ -10,7 +10,7 @@ checksum. This repository holds the builds only; there is no source code here.
 | [ALTKit](#altkit) | 0.6.1 | Android 8.0+ | [ALTKit-0.6.1-release.apk](https://github.com/MeeLn/releases/releases/download/altkit-v0.6.1/ALTKit-0.6.1-release.apk) |
 | [AttendEase](#attendease) | 1.0.0 | Android 7.0+ | [AttendEase-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/attendease-v1.0.0/AttendEase-1.0.0-release.apk) |
 | [AttendEase Legacy](#attendease-legacy) | 1.0.0 | Android 5.0+ | [AttendEaseLegacy-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/attendease-legacy-v1.0.0/AttendEaseLegacy-1.0.0-release.apk) |
-| [DashLeapster](#dashleapster) | 1.0.1 | Linux x86_64 | [DashLeapster-1.0.1-linux-x86_64.tar.gz](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.1/DashLeapster-1.0.1-linux-x86_64.tar.gz) |
+| [DashLeapster](#dashleapster) | 1.0.1 | Linux x86_64, Windows x64 | [DashLeapster-1.0.1-linux-x86_64.tar.gz](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.1/DashLeapster-1.0.1-linux-x86_64.tar.gz) · [DashLeapster-1.0.1-windows-x64.zip](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.1/DashLeapster-1.0.1-windows-x64.zip) · [DashLeapster-1.0.1-windows-x64-setup.exe](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.1/DashLeapster-1.0.1-windows-x64-setup.exe) |
 | [The Uncounted](#the-uncounted) | 1.0.2 | Android 7.0+ | [TheUncounted-1.0.2-release.apk](https://github.com/MeeLn/releases/releases/download/theuncounted-v1.0.2/TheUncounted-1.0.2-release.apk) |
 
 All releases: [github.com/MeeLn/releases/releases](https://github.com/MeeLn/releases/releases)
@@ -105,7 +105,7 @@ two have different package names, install side by side and don't share data.
 
 **A 2D endless runner** written in C++17 with SDL2. Guide a box through an
 endless factory, avoid the red boxes and try to beat the saved high score.
-Prebuilt for Linux x86_64: no compiler, CMake or source checkout needed.
+Prebuilt for Linux x86_64 and Windows x64: no compiler, CMake or source checkout needed.
 
 ```sh
 tar xzf DashLeapster-1.0.1-linux-x86_64.tar.gz
@@ -113,21 +113,30 @@ cd DashLeapster
 ./dashleapster        # or ./install.sh for a desktop entry and a launcher
 ```
 
-Needs the SDL runtime libraries (Debian, Ubuntu, Kali):
+Linux needs the SDL runtime libraries (Debian, Ubuntu, Kali):
 
 ```sh
 sudo apt install libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-ttf-2.0-0 libsdl2-mixer-2.0-0
 ```
 
+On Windows x64, download `DashLeapster-1.0.1-windows-x64.zip`, extract it and run
+`DashLeapster.exe`. The archive includes the SDL DLLs. To install with shortcuts,
+download and run `DashLeapster-1.0.1-windows-x64-setup.exe`.
+
 | | |
 | --- | --- |
 | Release | [dashleapster-v1.0.1](https://github.com/MeeLn/releases/releases/tag/dashleapster-v1.0.1) |
-| Requires | x86_64, glibc 2.34+, libstdc++ with GLIBCXX_3.4.32 |
+| Linux requires | x86_64, glibc 2.34+, libstdc++ with GLIBCXX_3.4.32 |
+| Windows requires | Windows x64; SDL DLLs included |
 | Controls | Space jump · ↑ flip gravity · ↓ reset gravity · F11 fullscreen |
-| SHA-256 | `cb46f6b6de93cd5e80836d6fb6d68f90eafbef57bf7189513fce0d5502aaf03e` |
-| Size | 25,087,841 bytes |
+| Linux SHA-256 | `cb46f6b6de93cd5e80836d6fb6d68f90eafbef57bf7189513fce0d5502aaf03e` |
+| Linux size | 25,087,841 bytes |
+| Windows ZIP SHA-256 | `5e06d5a9b249252b22246822480e204c8fa711149737809bcb662edb357c8292` |
+| Windows ZIP size | 27,515,162 bytes |
+| Windows installer SHA-256 | `39bb7943d9227b41cfb1892c327de88fb13ac038824f18d4a3eabc3fdc973ef3` |
+| Windows installer size | 23,855,886 bytes |
 
-Linux only; a Windows package is not included.
+Linux x86_64 and Windows x64 packages are included.
 
 ## The Uncounted
 
