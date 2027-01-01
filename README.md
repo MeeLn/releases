@@ -9,9 +9,9 @@ checksum. This repository holds the builds only; there is no source code here.
 | [ZeroGrid](#zerogrid) | 1.0.1 | Android 7.0+ | [ZeroGrid-1.0.1-release.apk](https://github.com/MeeLn/releases/releases/download/zerogrid-v1.0.1/ZeroGrid-1.0.1-release.apk) |
 | [ALTKit](#altkit) | 0.6.1 | Android 8.0+ | [ALTKit-0.6.1-release.apk](https://github.com/MeeLn/releases/releases/download/altkit-v0.6.1/ALTKit-0.6.1-release.apk) |
 | [AttendEase](#attendease) | 1.0.0 | Android 7.0+ | [AttendEase-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/attendease-v1.0.0/AttendEase-1.0.0-release.apk) |
-| [AttendEase Legacy](#attendease-legacy) | 1.0 | Android 5.0+ | [Legacy_AttendEase.apk](https://github.com/MeeLn/releases/releases/download/attendease-legacy-v1.0/Legacy_AttendEase.apk) |
-| [DashLeapster](#dashleapster) | 1.0.1 | Linux x86_64 | [DashLeapster-linux-x86_64.tar.gz](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.1/DashLeapster-linux-x86_64.tar.gz) |
-| [The Uncounted](#the-uncounted) | 1.0.1 | Android 7.0+ | [TheUncounted-1.0.1-release.apk](https://github.com/MeeLn/releases/releases/download/theuncounted-v1.0.1/TheUncounted-1.0.1-release.apk) |
+| [AttendEase Legacy](#attendease-legacy) | 1.0.0 | Android 5.0+ | [AttendEaseLegacy-1.0.0-release.apk](https://github.com/MeeLn/releases/releases/download/attendease-legacy-v1.0.0/AttendEaseLegacy-1.0.0-release.apk) |
+| [DashLeapster](#dashleapster) | 1.0.1 | Linux x86_64 | [DashLeapster-1.0.1-linux-x86_64.tar.gz](https://github.com/MeeLn/releases/releases/download/dashleapster-v1.0.1/DashLeapster-1.0.1-linux-x86_64.tar.gz) |
+| [The Uncounted](#the-uncounted) | 1.0.2 | Android 7.0+ | [TheUncounted-1.0.2-release.apk](https://github.com/MeeLn/releases/releases/download/theuncounted-v1.0.2/TheUncounted-1.0.2-release.apk) |
 
 All releases: [github.com/MeeLn/releases/releases](https://github.com/MeeLn/releases/releases)
 
@@ -94,12 +94,12 @@ two have different package names, install side by side and don't share data.
 
 | | |
 | --- | --- |
-| Release | [attendease-legacy-v1.0](https://github.com/MeeLn/releases/releases/tag/attendease-legacy-v1.0) |
+| Release | [attendease-legacy-v1.0.0](https://github.com/MeeLn/releases/releases/tag/attendease-legacy-v1.0.0) |
 | Package | `com.example.loginscreen` |
 | Requires | Android 5.0+ (API 21), target SDK 34 |
 | Permissions | Camera, read/write external storage, network state |
-| SHA-256 | `97e51a893dda5dbce63fa5ef640b8c5688624d150da6e2c706100d02fd00d2d0` |
-| Size | 101,731,779 bytes |
+| SHA-256 | `5a1d877b1940fe2c8154d9b9f68c0a837804a6647fffc6c9922c389665fbd41b` |
+| Size | 101,911,079 bytes |
 
 ## DashLeapster
 
@@ -108,7 +108,7 @@ endless factory, avoid the red boxes and try to beat the saved high score.
 Prebuilt for Linux x86_64: no compiler, CMake or source checkout needed.
 
 ```sh
-tar xzf DashLeapster-linux-x86_64.tar.gz
+tar xzf DashLeapster-1.0.1-linux-x86_64.tar.gz
 cd DashLeapster
 ./dashleapster        # or ./install.sh for a desktop entry and a launcher
 ```
@@ -124,8 +124,8 @@ sudo apt install libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-ttf-2.0-0 libsdl2-mix
 | Release | [dashleapster-v1.0.1](https://github.com/MeeLn/releases/releases/tag/dashleapster-v1.0.1) |
 | Requires | x86_64, glibc 2.34+, libstdc++ with GLIBCXX_3.4.32 |
 | Controls | Space jump · ↑ flip gravity · ↓ reset gravity · F11 fullscreen |
-| SHA-256 | `27a417c48a6d65906292323642b331c344faae9556fd38a5954a0abaee5a00d9` |
-| Size | 25,088,209 bytes |
+| SHA-256 | `cb46f6b6de93cd5e80836d6fb6d68f90eafbef57bf7189513fce0d5502aaf03e` |
+| Size | 25,087,841 bytes |
 
 Linux only; a Windows package is not included.
 
@@ -146,12 +146,12 @@ Four prisons, called Case Files, each with its own story and several ways out.
 
 | | |
 | --- | --- |
-| Release | [theuncounted-v1.0.1](https://github.com/MeeLn/releases/releases/tag/theuncounted-v1.0.1) |
+| Release | [theuncounted-v1.0.2](https://github.com/MeeLn/releases/releases/tag/theuncounted-v1.0.2) |
 | Package | `com.theuncounted.game` |
 | Requires | Android 7.0+ (API 24), target SDK 36; landscape |
 | Permissions | None (no network code, no data collected) |
-| SHA-256 | `075b73634780c223a88e67be5b07599e240ad71167030a8c81480467637f0e59` |
-| Size | 71,901,054 bytes |
+| SHA-256 | `2be0870acddaff777f2333b2568e254e625ccd31c2b7cc0944b8fa42359db739` |
+| Size | 72,015,742 bytes |
 
 ---
 
